@@ -1,66 +1,48 @@
-<h1 align="center">Hi 👋, I'm David</h1>
+<h1 align="center">Hi, I'm David</h1>
 
-<p align="center">A passionate Python Developer who loves to bring creative ideas to life through code. I'm fascinated by the power of open source and enjoy exploring new technologies.</p>
+<p align="center">
+  Backend engineer building production systems in Python and Kotlin, increasingly focused on AI engineering.<br/>
+  I like work where the hard part is getting the details right, and systems that know when not to answer.
+</p>
 
----
-
-- 🌱 I’m currently working remote as a **Python Developer** specializing in Backend Development.
-- 👯 I’m looking to collaborate on open source projects, particularly those centered around the dynamic world of Django development.
-- 💬 Ask me about **Web Development**, especially Django, VueJS, Flask & Javascript.
-- 📫 How to reach me [puertadavid96182@gmail.com](mailto:puertadavid96182@gmail.com)
-- ⚡ Fun fact: When I'm not coding, I'm probably navigating through virtual realms in video games or binge-watching captivating series and movies, indulging in the diverse stories and experiences they offer.
-
----
-
-<h3 align="left">Connect with me:</h3>
-
-[![Linkedin Badge](https://img.shields.io/badge/-DavidPuerta-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/david-puerta-martín-9b89b920b/)](https://www.linkedin.com/in/david-puerta-martín-9b89b920b/)  [![Website Badge](https://img.shields.io/badge/-portfolio-e34f26?style=flat-square&logo=HTML5&logoColor=white&link=https://david96182.github.io/)](https://david96182.github.io/)  [![Gmail Badge](https://img.shields.io/badge/-puertadavid96182@gmail.com-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:puertadavid96182@gmail.com)](mailto:puertadavid96182@gmail.com)
-
----
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p>
-    <img src="https://img.shields.io/badge/-Github-181717?style=flat-square&logo=GitHub&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Git-F44D27?style=flat-square&logo=Git&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=NPM&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Python-C5A600?style=flat-square&logo=Python&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-MySQL-F29111?style=flat-square&logo=MySQL&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Postgresql-5849BE?style=flat-square&logo=Postgresql&logoColor=blue"/>
-    <img src="https://img.shields.io/badge/-Vue.js-42B883?style=flat-square&logo=Vue.js&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Linux-A80030?style=flat-square&logo=Linux&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Archlinux-000000?style=flat-square&logo=Archlinux&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Bash-000000?style=flat-square&logo=Gnubash&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Javascript-F29111?style=flat-square&logo=Javascript&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Docker-23A9F2?style=flat-square&logo=Docker&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Java-E34F26?style=flat-square&logo=Java&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-MongoDB-42B883?style=flat-square&logo=MongoDB&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Postman-F29111?style=flat-square&logo=Postman&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-NodeJS-42B883?style=flat-square&logo=NodeJS&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Selenium-66CC66?style=flat-square&logo=Selenium&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Nginx-0D9579?style=flat-square&logo=Nginx&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Django-053B30?style=flat-square&logo=Django&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=Flask&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-uWSGI-000000?style=flat-square&logo=uWSGI&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Redis-990000?style=flat-square&logo=Redis&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Ansible-000000?style=flat-square&logo=Ansible&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Jenkins-990000?style=flat-square&logo=Jenkins&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-UML-BDA558?style=flat-square&logo=UML&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Bootstrap-470E62?style=flat-square&logo=Bootstrap&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Wireshark-87CEEB?style=flat-square&logo=Wireshark&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Lvim-5849BE?style=flat-square&logo=Lvim&logoColor=blue"/>
-    <img src="https://img.shields.io/badge/-Web2py-42B883?style=flat-square&logo=Web2py&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Mariadb-000000?style=flat-square&logo=Mariadb&logoColor=white"/>
-    <img src="https://img.shields.io/badge/-Rust-F29111?style=flat-square&logo=Rust&logoColor=red"/>
-    <img src="https://img.shields.io/badge/-Odoo-875A7B?style=flat-square&logo=Odoo&logoColor=pink"/>
-    <img src="https://img.shields.io/badge/-React-58C4DC?style=flat-square&logo=React"/>
+<p align="center">
+  <a href="https://david96182.github.io/"><img src="https://img.shields.io/badge/website-david96182.github.io-0E6E6E?style=flat-square" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/david-puerta-martin"><img src="https://img.shields.io/badge/LinkedIn-David%20Puerta-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:puertadavid96182@gmail.com"><img src="https://img.shields.io/badge/email-puertadavid96182@gmail.com-444?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://david96182.github.io/David_Puerta-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-14202B?style=flat-square" alt="CV"></a>
 </p>
 
 ---
 
-<p align = "center">
-  <img src = "https://github-readme-stats.vercel.app/api?username=david96182&show_icons=true&theme=bear" width = 400>
-  <img src = "https://github-readme-streak-stats.herokuapp.com?user=david96182&theme=dark&hide_border=true" width = 400>
+### Now
+
+- 🚲 **Software Engineer at [JobRad](https://www.jobrad.org/)**: confidence-scored product matching, hybrid PostgreSQL catalogue search (Kotlin, Spring Boot), LLM-assisted product validation (Python, FastAPI) and order auto-approval in Odoo, which now approves about a quarter of all orders end to end.
+- 🧪 **Side project, [Cribrix](https://github.com/david96182/cribrix)**: a precision-first RAG orchestrator that filters before it generates and verifies before it answers. On a 62-question labelled set it refused 22/22 unanswerable questions and answered 34/34 answerable ones correctly, with a reproducible, CI-gated evaluation.
+- 🔐 Interested in security, especially where it meets AI: prompt injection, data leakage, and how much autonomy agents should get.
+
+### Ask me about
+
+PostgreSQL search (full-text, trigram, pgvector) · product matching · RAG evaluation · Python · Kotlin · Odoo
+
+<sub>When I'm not coding, I'm usually listening to rock or playing games.</sub>
+
+---
+
+<h3 align="left">Languages and tools</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo"/>
+  <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
+  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
 </p>
